@@ -31,4 +31,4 @@ Backend developer. No bullshit, just clean code, solid architecture, and high pe
 
 ### 📊 GitHub Stats
 
-[!["Sultan's GitHub stats"](https://github-readme-stats.vercel.app/api?username=ваша_учетка_тут&show_icons=true&theme=dark)](https://github.com/ваша_учетка_тут)
+[!["Sultan's GitHub stats"](https://github-readme-stats.vercel.app/api?username=sultankurb&show_icons=true&theme=dark)](https://github.com/sultankurb)
