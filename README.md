@@ -6,7 +6,7 @@ Backend developer. No bullshit, just clean code, solid architecture, and high pe
 
 ### 🛠️ Tech Stack
 
-*   **Languages:** Python **
+*   **Languages:** Python 
 *   **Backend & APIs:** FastAPI, aiogram, SQLAlchemy
 *   **Databases:** PostgreSQL (indexing, optimization, complex queries)
 *   **Architecture Patterns:** Modular Monoliths, Repository Pattern, Unit of Work
